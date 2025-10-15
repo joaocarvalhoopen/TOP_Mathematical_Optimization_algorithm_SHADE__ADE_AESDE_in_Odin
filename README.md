@@ -27,8 +27,8 @@ Rosenbrock
 200 Dimensions -    1 m 27 second
 300 Dimensions -    5 m 16 seconds
 500 Dimensions -   30 m 
-600 Dimensões  -   < 56 m 
-700 Dimensios  -   ???
+600 Dimensions - < 56 m 
+700 Dimensions -   ???
 ```
 
 ## Single Thread VS Multi Thread
